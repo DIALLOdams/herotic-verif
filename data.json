@@ -146,5 +146,22 @@
       { "matiere": "Théorie : Verticale gestuelle humaine", "note": "6,5/10" },
       { "matiere": "Pratique", "note": "6/10" }
     ]
+  },
+  "HT-2026-0015": {
+    "nom": "ELHADJ FODE SENY FOFANA",
+    "formation": "Cyber HeroTic - Informatique",
+    "evaluations": [
+      { "matiere": "Excel avancé", "note": "7,75/10" }
+    ]
+  },
+  "HT-2026-0016": {
+    "nom": "TOURE THIANY",
+    "formation": "Cyber HeroTic - Informatique",
+    "evaluations": [
+      { "matiere": "Windows", "note": "8,5/10" },
+      { "matiere": "Word", "note": "8,83/10" },
+      { "matiere": "Excel", "note": "9,8/10" },
+      { "matiere": "Moyenne générale", "note": "9,04/10" }
+    ]
   }
 }
