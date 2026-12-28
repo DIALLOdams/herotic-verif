@@ -174,5 +174,12 @@
       { "matiere": "Théorie : Verticale gestuelle humaine", "note": "7/10" },
       { "matiere": "Pratique", "note": "6,5/10" }
     ]
+  },
+  "HT-2026-0018": {
+    "nom": "THIERNO SALMANA BAH",
+    "formation": "Cyber HeroTic - Informatique",
+    "evaluations": [
+      { "matiere": "Excel avancé", "note": "6,5/10" }
+    ]
   }
 }
